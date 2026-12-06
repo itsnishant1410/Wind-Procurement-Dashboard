@@ -20,4 +20,8 @@ Note: all data is sample data. It is not from a real company.
 Excel, Power Query, Power BI
 
 ## Dashboard preview
-![Dashboard](images/dashboard_overview.png)
+<img width="1612" height="927" alt="Dashboard_Overview" src="https://github.com/user-attachments/assets/060229f3-6390-433b-9472-3993cb9b3710" />
+
+## Tracker Preview
+<img width="1897" height="820" alt="Procurement_Tracker" src="https://github.com/user-attachments/assets/45ff2be7-2ad5-45dd-957b-a9d8dc5d628c" />
+
